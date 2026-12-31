@@ -173,6 +173,4 @@ go test ./...
 - Credit reports are personal data. Keep logs, saved assessments and report files restricted, and make sure your use complies with the data protection law and the data-source agreements that apply to you.
 - This is a decision-support tool. Its verdicts are not a substitute for your own credit policy and human judgement.
 
-## Licence
 
-Add a licence file of your choice before publishing.
