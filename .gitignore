@@ -1,0 +1,26 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Private bureau adapters (kept out of the public repo)
+*_private.go
+
+# Go build artifacts
+credit-assessment
+credit-assessment.exe
+*.exe
+*.test
+*.out
+go.work
+
+# Saved reports and test output (contain personal data)
+*_report.json
+assessment_*.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
